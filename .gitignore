@@ -1,0 +1,39 @@
+/build/
+/.gradle/
+/.idea/
+/.vscode/
+/*.iml
+/*.log
+/.DS_Store
+/*.class
+/*.jar
+/*.war
+/.env
+/local.properties
+/.mcp/
+# IntelliJ
+out/
+
+# OS files
+Thumbs.db
+ehthumbs.db
+
+# Maven
+target/
+
+# Gradle Wrapper
+.gradle/
+
+# Kotlin
+*.kotlin_module
+
+# Logs
+logs/
+*.log
+
+# Lockfiles
+.gradle
+
+# Ignore Gitea config mentioned in README
+.gitea/
+
